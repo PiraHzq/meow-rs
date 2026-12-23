@@ -72,6 +72,8 @@
 mod device;
 mod direct_udp;
 mod dns;
+/// 供宿主启动时清理残留的 Windows TUN loopback DNS。
+pub use dns::cleanup_stale_windows_dns;
 #[cfg(target_os = "windows")]
 mod local_dns;
 mod outbound_binding;

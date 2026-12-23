@@ -187,6 +187,7 @@ windows-sys = { workspace = true, optional = true, features = [
     "Win32_NetworkManagement_IpHelper",
     "Win32_NetworkManagement_Ndis",
     "Win32_Networking_WinSock",
+    "Win32_System_Registry",
 ] }
 
 # listener-tun: global auto-route installs policy rules and a routing table
